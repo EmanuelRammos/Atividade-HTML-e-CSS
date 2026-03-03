@@ -1,0 +1,21 @@
+body {
+    background-color: rgb(183, 184, 181); /*cor de fundo*/
+}
+h1 {
+    color: rgb(244, 248, 13);/*cor da fonte*/
+    font-size: 50px;/*tamanho da fonte*/
+}
+/* usando borda*/
+p{
+    border: solid rgb(6, 7, 6) 5px;/*borda*/
+    width: 5000px;/*tamanho*/
+}
+.texto{
+    background-color: aqua;
+    font-size: 80px;
+}
+#rodape {
+    background-color: beige;
+    width: 300px;
+    font-size: 50px;
+}
